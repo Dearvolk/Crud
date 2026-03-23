@@ -1,0 +1,12 @@
+help to store data in  users browser
+LOCAL STORAGE= persistant data storing , stored as ket -value it should be storing,, limit 5-10MB
+SESSION STORAGE= ket-value pair, data is cleared when tab is closed,,limit 5mb
+- insert: setItem("key","value")
+-get data: getItem("key")
+- remove data : removeItem("key")
+-clear all data: clear()
+- convert any type to string : JSON.stringify(data)
+-parse string to original type :JSON.parse(data)
+
+-cookies: small key-value data, can be session based 
+-Indexdobn
